@@ -1,0 +1,9 @@
+ac = float(input("Please enter the actual cost of the product: "))
+sa = float(input("Please enter the sales amount: "))
+
+if (sa > ac):
+    profit = sa - ac
+    print("Profit:", profit)
+else:
+    loss = ac - sa
+    print("Loss:", loss)
