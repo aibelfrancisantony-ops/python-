@@ -1,0 +1,11 @@
+medical_caues = input("did you have a medical caues?(y/n):  ").strip().upper
+
+if medical_caues == 'y':
+    print("you are allowed")
+else:
+    atten = int(input("enter the attendance of the student: "))
+
+    if atten >= 75:
+        print("allowed")
+    else:
+        print("not allowed")
