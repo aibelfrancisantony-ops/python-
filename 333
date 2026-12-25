@@ -1,0 +1,11 @@
+def decimal_to_binary(n):
+    if n == 0:
+        return "0"
+    remainders = []
+    while n > 0:
+        remainders.append(str(n % 2))
+        n = n // 2
+    return "".join(reversed(remainders))
+
+number = int(input("Enter a number: "))
+print(decimal_to_binary(number))
